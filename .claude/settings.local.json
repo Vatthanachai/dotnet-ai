@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"Z:\\\\source\\\\personals\\\\net\\\\AI-CLI\" -Force)",
+      "Bash(Select-Object -Property Name, PSIsContainer)",
+      "Bash(rtk ls *)",
+      "Bash(rtk find *)",
+      "Bash(rtk read *)",
+      "Bash(dotnet --version)",
+      "Bash(rtk dotnet *)",
+      "Bash(dotnet test *)"
+    ]
+  }
+}
